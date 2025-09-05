@@ -1,0 +1,10 @@
+<html>
+<head><title>intro</title></head>
+<body bgcolor="sky-blue">
+<h1>self introduction</h1><b><i>
+i am Abhay Pratap Singh.
+i am a student of 'o level batch'.
+i am wanted to become a high court advocate.
+i am lives in jhalwa Prayagraj.<b><i>
+</body>
+</html>
